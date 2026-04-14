@@ -22,7 +22,7 @@ namespace CRUDMahasiswaADO // Nama namespace sesuai dengan nama proyek Anda
             conn = new SqlConnection(connectionString);
         }
 
-        private void ConnectToDatabase()
+        private void ConnectToDatabase() // Method untuk menghubungkan ke database
         {
             try
             {
