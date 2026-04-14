@@ -92,7 +92,7 @@ namespace CRUDMahasiswaADO // Nama namespace sesuai dengan nama proyek Anda
 
         }
 
-        private void btnInsert_Click(object sender, EventArgs e)
+        private void btnInsert_Click(object sender, EventArgs e) // Event handler untuk tombol Insert
         {
             try
             {
