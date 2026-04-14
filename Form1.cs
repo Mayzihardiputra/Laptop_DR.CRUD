@@ -208,7 +208,7 @@ namespace CRUDMahasiswaADO // Nama namespace sesuai dengan nama proyek Anda
             }
         }
 
-        private void btndelete_Click(object sender, EventArgs e)
+        private void btndelete_Click(object sender, EventArgs e) // Event handler untuk tombol Delete
         {
             try
             {
