@@ -41,7 +41,7 @@ namespace CRUDMahasiswaADO // Nama namespace sesuai dengan nama proyek Anda
            
         }
 
-        private void btnConnect_Click(object sender, EventArgs e)
+        private void btnConnect_Click(object sender, EventArgs e) // Event handler untuk tombol Connect
         {
             ConnectToDatabase();
         }
