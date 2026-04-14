@@ -247,7 +247,7 @@ namespace CRUDMahasiswaADO // Nama namespace sesuai dengan nama proyek Anda
             }
         }
 
-        private void dataGridView2_CellClick(object sender, DataGridViewCellEventArgs e)
+        private void dataGridView2_CellClick(object sender, DataGridViewCellEventArgs e) // Event handler untuk klik pada DataGridView
         {
             if (e.RowIndex >= 0)
             {
@@ -262,7 +262,7 @@ namespace CRUDMahasiswaADO // Nama namespace sesuai dengan nama proyek Anda
             }
         }
 
-        private void ClearForm()
+        private void ClearForm() // Method untuk membersihkan form setelah operasi Insert, Update, atau Delete
         {
             txtNIM.Clear();
             txtNama.Clear();
@@ -274,7 +274,7 @@ namespace CRUDMahasiswaADO // Nama namespace sesuai dengan nama proyek Anda
 
 
 
-        private void Form1_Load(object sender, EventArgs e)
+        private void Form1_Load(object sender, EventArgs e) // Event handler untuk saat form pertama kali dimuat
         {
             cmbJK.Items.Clear();
             cmbJK.Items.Add("L");
